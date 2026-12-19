@@ -50,7 +50,8 @@
       "toConfirm": "À confirmer",
       "contactBtn": "M'écrire un e-mail",
       "footer": "Fait à la main, sans traceur ni cookie.",
-      "visit": "Voir le site"
+      "visit": "Voir le site",
+      "boardTitle": "Parcours"
     },
     "hero": {
       "kicker": "La Hulpe, Belgique",
@@ -245,6 +246,20 @@
         ],
         "confirm": "Toujours actif sur LinkedIn : terminé ou en cours ?"
       }
+    ],
+    "stats": [
+      {
+        "value": "5 000+",
+        "label": "dossiers de primes et subsides accompagnés"
+      },
+      {
+        "value": "3",
+        "label": "régions belges : Bruxelles, Flandre, Wallonie"
+      },
+      {
+        "value": "15 ans",
+        "label": "dans les subsides à la rénovation"
+      }
     ]
   },
   "en": {
@@ -270,7 +285,8 @@
       "toConfirm": "To be confirmed",
       "contactBtn": "Send me an email",
       "footer": "Handmade, with no trackers or cookies.",
-      "visit": "Visit the site"
+      "visit": "Visit the site",
+      "boardTitle": "Journey"
     },
     "hero": {
       "kicker": "La Hulpe, Belgium",
@@ -464,6 +480,20 @@
           "reno"
         ],
         "confirm": "Still active on LinkedIn: completed or ongoing?"
+      }
+    ],
+    "stats": [
+      {
+        "value": "5,000+",
+        "label": "grant and subsidy files supported"
+      },
+      {
+        "value": "3",
+        "label": "Belgian regions: Brussels, Flanders, Wallonia"
+      },
+      {
+        "value": "15 yrs",
+        "label": "in renovation subsidies"
       }
     ]
   }

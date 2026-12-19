@@ -31,6 +31,7 @@
 
   <header class="top">
     <a class="brand" href="#" aria-label="Robin du Parc">RdP</a>
+    <nav class="anchors" id="anchors" aria-label="Sections"></nav>
     <nav class="tools" aria-label="Préférences">
       <button type="button" id="lang-btn" class="btn-ghost" lang="en" aria-label="EN, switch to English">EN</button>
       <button type="button" id="theme-btn" class="btn-ghost" aria-pressed="false">
@@ -39,36 +40,47 @@
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="main" class="board">
+    <section class="tile hero" aria-labelledby="hero-title">
+      <div class="portrait" id="portrait" role="img" aria-label="Portrait de Robin du Parc">RdP</div>
       <div class="hero-text">
         <p class="kicker" id="hero-kicker">La Hulpe, Belgique</p>
         <h1 id="hero-title">Robin du Parc</h1>
         <p class="tagline" id="hero-tagline">Administrateur, auteur, coach repos, rénovation patrimoine, web developer.</p>
-        <p class="intro" id="hero-intro">Bio-ingénieur de formation (eaux et forêts), j&#39;ai accompagné plus de 5 000 dossiers de primes et subsides à la rénovation. Je construis aujourd&#39;hui ren0vate, et je me tourne vers le patrimoine, le repos et l&#39;écriture.</p>
-        <p><a class="btn" href="#contact" id="hero-cta">M'écrire un e-mail</a></p>
+        <p class="intro" id="hero-intro">Bio-ingénieur de formation (eaux et forêts), j'ai accompagné plus de 5 000 dossiers de primes et subsides à la rénovation. Je construis aujourd'hui ren0vate, et je me tourne vers le patrimoine, le repos et l'écriture.</p>
       </div>
-      <div class="portrait" id="portrait" role="img" aria-label="Portrait de Robin du Parc">RdP</div>
     </section>
 
-    <section id="journey" class="block" aria-labelledby="journey-title">
+    <ul class="stats" id="stats"></ul>
+
+    <div class="bar" id="bar">
+      <div class="filters" id="filters" role="group" aria-label="Filtrer par thème"></div>
+    </div>
+
+    <section class="tile" id="journey" aria-labelledby="journey-title">
       <h2 id="journey-title">Parcours</h2>
-      <p class="lead" id="journey-lead">Du passé vers ce qui vient. Choisis un thème pour mettre en évidence les étapes liées.</p>
-      <div class="filters" id="filters" role="group"></div>
-      <ol class="timeline" id="timeline"></ol>
+      <div class="cols" id="journey-list"></div>
     </section>
 
-    <section id="projects" class="block" aria-labelledby="projects-title">
+    <section class="tile" id="future" aria-labelledby="future-title">
+      <h2 id="future-title">À venir</h2>
+      <div class="cols" id="future-list"></div>
+    </section>
+
+    <section class="tile wide" id="creations" aria-labelledby="projects-title">
       <h2 id="projects-title">Ce que je construis</h2>
-      <p class="lead" id="projects-lead">Projets en cours, à venir ou terminés.</p>
       <ul class="cards" id="cards"></ul>
     </section>
 
-    <section id="contact" class="block contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <p class="lead" id="contact-lead">Un projet, une question, une idée ? Écris-moi.</p>
-      <p><button type="button" class="btn" id="mail-btn">M'écrire un e-mail</button></p>
-      <ul class="links" id="links"></ul>
+    <section id="contact" class="tile wide contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+        <p class="lead" id="contact-lead">Un projet, une question, une idée ? Écris-moi.</p>
+      </div>
+      <div class="contact-actions">
+        <button type="button" class="btn" id="mail-btn">M'écrire un e-mail</button>
+        <ul class="links" id="links"></ul>
+      </div>
     </section>
     <noscript><p class="lead">Ce site nécessite JavaScript pour afficher son contenu. / This site needs JavaScript to display its content.</p></noscript>
   </main>
