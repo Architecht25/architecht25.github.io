@@ -131,10 +131,10 @@
       var li = el('li', 'step reveal');
       li.setAttribute('data-phase', s.phase);
       li.setAttribute('data-themes', s.themes.join(' '));
-      li.appendChild(el('p', 'phase', ui[s.phase]));
+      li.appendChild(el('p', 'phase', ui[s.phase] + (s.period ? ' · ' + s.period : '')));
       li.appendChild(el('h3', null, s.title));
       li.appendChild(el('p', null, s.text));
-      li.appendChild(tagList(c, s.themes));
+      if (s.themes.length) li.appendChild(tagList(c, s.themes));
       if (s.confirm) li.appendChild(el('span', 'confirm', '[' + ui.toConfirm + '] ' + s.confirm));
       tl.appendChild(li);
     });
@@ -149,6 +149,11 @@
       li.appendChild(el('h3', null, pr.title));
       li.appendChild(el('p', null, pr.text));
       li.appendChild(tagList(c, pr.themes));
+      if (pr.url) {
+        var a = el('a', null, ui.visit + ' ↗');
+        a.href = pr.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        li.appendChild(a);
+      }
       if (pr.confirm) li.appendChild(el('span', 'confirm', '[' + ui.toConfirm + '] ' + pr.confirm));
       cards.appendChild(li);
     });

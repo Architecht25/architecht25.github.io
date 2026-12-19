@@ -1,12 +1,31 @@
 {
   "site": {
     "name": "Robin du Parc",
-    "email": { "user": "duparcrobin", "domain": "gmail.com" },
+    "email": {
+      "user": "duparcrobin",
+      "domain": "gmail.com"
+    },
     "links": [
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/robinduparc/" },
-      { "label": "Facebook", "url": "https://www.facebook.com/robin.d.parc" }
+      {
+        "label": "ren0vate.be",
+        "url": "https://www.ren0vate.be"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/robinduparc/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/robin.d.parc"
+      }
     ],
-    "themes": ["reno", "patrimoine", "tech", "ecriture", "repos"]
+    "themes": [
+      "reno",
+      "patrimoine",
+      "tech",
+      "ecriture",
+      "repos"
+    ]
   },
   "fr": {
     "meta": {
@@ -23,22 +42,36 @@
       "past": "Passé",
       "present": "Présent",
       "future": "À venir",
-      "status": { "ongoing": "En cours", "upcoming": "À venir", "done": "Terminé" },
+      "status": {
+        "ongoing": "En cours",
+        "upcoming": "À venir",
+        "done": "Terminé"
+      },
       "toConfirm": "À confirmer",
       "contactBtn": "M'écrire un e-mail",
-      "footer": "Fait à la main, sans traceur ni cookie."
+      "footer": "Fait à la main, sans traceur ni cookie.",
+      "visit": "Voir le site"
     },
     "hero": {
       "kicker": "La Hulpe, Belgique",
       "title": "Robin du Parc",
       "tagline": "Administrateur, auteur, coach repos, rénovation patrimoine, web developer.",
-      "intro": "Bio-ingénieur de formation, j'ai passé une quinzaine d'années à accompagner des projets de rénovation et leurs subsides. Aujourd'hui, je me tourne vers le patrimoine, le repos, l'écriture et la création web.",
+      "intro": "Bio-ingénieur de formation (eaux et forêts), j'ai accompagné plus de 5 000 dossiers de primes et subsides à la rénovation. Je construis aujourd'hui ren0vate, et je me tourne vers le patrimoine, le repos et l'écriture.",
       "photoAlt": "Portrait de Robin du Parc"
     },
     "sections": {
-      "journey": { "title": "Parcours", "lead": "Du passé vers ce qui vient. Choisis un thème pour mettre en évidence les étapes liées." },
-      "projects": { "title": "Ce que je construis", "lead": "Projets en cours, à venir ou terminés." },
-      "contact": { "title": "Contact", "lead": "Un projet, une question, une idée ? Écris-moi." }
+      "journey": {
+        "title": "Parcours",
+        "lead": "Du passé vers ce qui vient. Choisis un thème pour mettre en évidence les étapes liées."
+      },
+      "projects": {
+        "title": "Ce que je construis",
+        "lead": "Projets en cours, à venir ou terminés."
+      },
+      "contact": {
+        "title": "Contact",
+        "lead": "Un projet, une question, une idée ? Écris-moi."
+      }
     },
     "themeNames": {
       "reno": "Rénovation et subsides",
@@ -50,89 +83,167 @@
     "timeline": [
       {
         "phase": "past",
-        "title": "Bio-ingénieur",
-        "text": "Gembloux Agro-Bio Tech, orientation eaux et forêts, puis une année Erasmus à l'ETSI Montes (Universidad Politécnica de Madrid).",
-        "themes": ["patrimoine"]
+        "period": "1998 – 2005",
+        "title": "Bio-ingénieur, puis gestion d'entreprise",
+        "text": "Gembloux Agro-Bio Tech (Université de Liège), eaux et forêts, avec une année Erasmus à l'ETSI Montes (Universidad Politécnica de Madrid). Puis une licence en gestion d'entreprises à l'ICHEC Brussels Management School.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2004 – 2008",
+        "title": "European Landowners' Organization",
+        "text": "Directeur du département forêts et ressources naturelles : lobbying et gestion de subsides à l'échelle européenne.",
+        "themes": [
+          "patrimoine",
+          "reno"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2007 – 2021",
+        "title": "Plant Development",
+        "text": "Manager d'une société de production et de vente de rhododendrons et d'azalées remarquables de grande taille, active depuis 45 ans.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2008 – 2009",
+        "title": "Biocarburants",
+        "text": "Développement de projets chez Alcogroup (Bruxelles), puis gestion de projets chez Europam (Italie).",
+        "themes": []
       },
       {
         "phase": "past",
         "title": "Primes-Services",
-        "text": "Fondateur et administrateur. Environ 15 ans à gérer des dossiers de subsides à la rénovation dans les trois régions belges : Bruxelles, Flandre et Wallonie.",
-        "themes": ["reno"]
+        "text": "Fondateur et administrateur. Une quinzaine d'années à accompagner particuliers, copropriétés et entreprises dans leurs dossiers de primes et subsides, dans les trois régions belges : plus de 5 000 dossiers.",
+        "themes": [
+          "reno"
+        ],
+        "confirm": "Toujours actif sur LinkedIn : à présenter comme passé ou comme présent ?"
       },
       {
         "phase": "past",
-        "title": "ArchiTECHt",
-        "text": "Société tech : applications et outils pour la rénovation et les primes.",
-        "themes": ["tech", "reno"],
-        "confirm": "Période et statut actuel de la société."
+        "period": "2022 – 2023",
+        "title": "Certificats Vlerick Business School",
+        "text": "Sustainability management (2022), puis « Take the Lead in Digital Business of the Future » (2023).",
+        "themes": [
+          "tech"
+        ]
       },
       {
-        "phase": "past",
-        "title": "manage-green",
-        "text": "Société de management.",
-        "themes": ["reno"],
-        "confirm": "Description de l'activité et période."
+        "phase": "present",
+        "period": "depuis 2017",
+        "title": "Manage Green",
+        "text": "Gestion administrative et financière de sociétés pour compte de tiers, développement d'entreprises à vocation environnementale et durable, actions d'élévation de conscience.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "present",
+        "period": "depuis 2025",
+        "title": "ArchiTECHt et ren0vate",
+        "text": "Je fonde ArchiTECHt, qui développe ren0vate : une plateforme de gestion de chantier et de suivi des primes, pour les propriétaires, bailleurs et professionnels du bâtiment.",
+        "themes": [
+          "tech",
+          "reno"
+        ]
       },
       {
         "phase": "present",
         "title": "Web developer",
         "text": "Création de sites et d'outils sur mesure.",
-        "themes": ["tech"]
+        "themes": [
+          "tech"
+        ]
       },
       {
         "phase": "future",
         "title": "La Borbolla / Braña Sana",
         "text": "Rénovation d'un lieu à Llanes (Asturies, Espagne), pensé comme espace d'agrotourisme et de bien-être.",
-        "themes": ["patrimoine", "repos"],
+        "themes": [
+          "patrimoine",
+          "repos"
+        ],
         "confirm": "Avancement et calendrier."
       },
       {
         "phase": "future",
         "title": "Coach repos",
         "text": "Accompagnement autour du repos et de la récupération.",
-        "themes": ["repos"],
+        "themes": [
+          "repos"
+        ],
         "confirm": "Format de l'accompagnement."
       },
       {
         "phase": "future",
         "title": "Âme et conscience",
         "text": "Mon premier roman, en cours d'écriture.",
-        "themes": ["ecriture"]
+        "themes": [
+          "ecriture"
+        ]
       }
     ],
     "projects": [
       {
+        "title": "ren0vate",
+        "text": "Plateforme de gestion de chantier et de suivi des primes dans les trois régions belges, pensée pour une portée européenne.",
+        "status": "ongoing",
+        "themes": [
+          "tech",
+          "reno"
+        ],
+        "url": "https://www.ren0vate.be"
+      },
+      {
         "title": "La Borbolla / Braña Sana",
         "text": "Rénovation du patrimoine à Llanes (Asturies) : un lieu d'agrotourisme et de bien-être.",
         "status": "upcoming",
-        "themes": ["patrimoine", "repos"],
+        "themes": [
+          "patrimoine",
+          "repos"
+        ],
         "confirm": "Statut exact (en préparation ?)."
       },
       {
         "title": "Âme et conscience",
         "text": "Premier roman, en cours d'écriture.",
         "status": "ongoing",
-        "themes": ["ecriture"]
+        "themes": [
+          "ecriture"
+        ]
       },
       {
         "title": "Coaching repos",
         "text": "Accompagnement autour du repos et de la récupération.",
         "status": "upcoming",
-        "themes": ["repos"],
+        "themes": [
+          "repos"
+        ],
         "confirm": "Contenu de l'offre."
       },
       {
         "title": "Sites et outils web",
         "text": "Création de sites et d'outils pour la rénovation, les primes et au-delà.",
         "status": "ongoing",
-        "themes": ["tech", "reno"]
+        "themes": [
+          "tech",
+          "reno"
+        ]
       },
       {
         "title": "Primes-Services",
-        "text": "Gestion de dossiers de subsides à la rénovation dans les trois régions belges.",
+        "text": "Plus de 5 000 dossiers de primes et subsides à la rénovation accompagnés dans les trois régions belges.",
         "status": "done",
-        "themes": ["reno"]
+        "themes": [
+          "reno"
+        ],
+        "confirm": "Toujours actif sur LinkedIn : terminé ou en cours ?"
       }
     ]
   },
@@ -151,22 +262,36 @@
       "past": "Past",
       "present": "Present",
       "future": "Upcoming",
-      "status": { "ongoing": "In progress", "upcoming": "Upcoming", "done": "Completed" },
+      "status": {
+        "ongoing": "In progress",
+        "upcoming": "Upcoming",
+        "done": "Completed"
+      },
       "toConfirm": "To be confirmed",
       "contactBtn": "Send me an email",
-      "footer": "Handmade, with no trackers or cookies."
+      "footer": "Handmade, with no trackers or cookies.",
+      "visit": "Visit the site"
     },
     "hero": {
       "kicker": "La Hulpe, Belgium",
       "title": "Robin du Parc",
       "tagline": "Administrator, author, rest coach, heritage renovation, web developer.",
-      "intro": "A bio-engineer by training, I spent about fifteen years supporting renovation projects and their grants. Today I am turning towards heritage, rest, writing and web creation.",
+      "intro": "A bio-engineer by training (water and forests), I have supported over 5,000 renovation grant and subsidy files. Today I am building ren0vate, and turning towards heritage, rest and writing.",
       "photoAlt": "Portrait of Robin du Parc"
     },
     "sections": {
-      "journey": { "title": "Journey", "lead": "From the past towards what comes next. Pick a theme to highlight related steps." },
-      "projects": { "title": "What I'm building", "lead": "Projects in progress, upcoming or completed." },
-      "contact": { "title": "Contact", "lead": "A project, a question, an idea? Write to me." }
+      "journey": {
+        "title": "Journey",
+        "lead": "From the past towards what comes next. Pick a theme to highlight related steps."
+      },
+      "projects": {
+        "title": "What I'm building",
+        "lead": "Projects in progress, upcoming or completed."
+      },
+      "contact": {
+        "title": "Contact",
+        "lead": "A project, a question, an idea? Write to me."
+      }
     },
     "themeNames": {
       "reno": "Renovation and grants",
@@ -178,89 +303,167 @@
     "timeline": [
       {
         "phase": "past",
-        "title": "Bio-engineer",
-        "text": "Gembloux Agro-Bio Tech, water and forests track, then an Erasmus year at ETSI Montes (Universidad Politécnica de Madrid).",
-        "themes": ["patrimoine"]
+        "period": "1998 – 2005",
+        "title": "Bio-engineer, then business management",
+        "text": "Gembloux Agro-Bio Tech (University of Liège), water and forests, with an Erasmus year at ETSI Montes (Universidad Politécnica de Madrid). Then a degree in business management at ICHEC Brussels Management School.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2004 – 2008",
+        "title": "European Landowners' Organization",
+        "text": "Director of the forest and natural resources department: lobbying and grant management at European level.",
+        "themes": [
+          "patrimoine",
+          "reno"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2007 – 2021",
+        "title": "Plant Development",
+        "text": "Manager of a company producing and selling remarkable large-size rhododendrons and azaleas, active for 45 years.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "past",
+        "period": "2008 – 2009",
+        "title": "Biofuels",
+        "text": "Project development at Alcogroup (Brussels), then project management at Europam (Italy).",
+        "themes": []
       },
       {
         "phase": "past",
         "title": "Primes-Services",
-        "text": "Founder and administrator. About 15 years handling renovation grant files in the three Belgian regions: Brussels, Flanders and Wallonia.",
-        "themes": ["reno"]
+        "text": "Founder and administrator. About fifteen years helping individuals, co-owners and companies with their grant and subsidy files across the three Belgian regions: over 5,000 files.",
+        "themes": [
+          "reno"
+        ],
+        "confirm": "Still active on LinkedIn: present as past or present?"
       },
       {
         "phase": "past",
-        "title": "ArchiTECHt",
-        "text": "Tech company: applications and tools for renovation and grants.",
-        "themes": ["tech", "reno"],
-        "confirm": "Period and current status of the company."
+        "period": "2022 – 2023",
+        "title": "Vlerick Business School certificates",
+        "text": "Sustainability management (2022), then \"Take the Lead in Digital Business of the Future\" (2023).",
+        "themes": [
+          "tech"
+        ]
       },
       {
-        "phase": "past",
-        "title": "manage-green",
-        "text": "Management company.",
-        "themes": ["reno"],
-        "confirm": "Description of the activity and period."
+        "phase": "present",
+        "period": "since 2017",
+        "title": "Manage Green",
+        "text": "Administrative and financial management of companies on behalf of third parties, development of environmental and sustainable businesses, consciousness-raising actions.",
+        "themes": [
+          "patrimoine"
+        ]
+      },
+      {
+        "phase": "present",
+        "period": "since 2025",
+        "title": "ArchiTECHt and ren0vate",
+        "text": "I founded ArchiTECHt, which develops ren0vate: a worksite management and grant tracking platform for owners, landlords and building professionals.",
+        "themes": [
+          "tech",
+          "reno"
+        ]
       },
       {
         "phase": "present",
         "title": "Web developer",
         "text": "Building custom websites and tools.",
-        "themes": ["tech"]
+        "themes": [
+          "tech"
+        ]
       },
       {
         "phase": "future",
         "title": "La Borbolla / Braña Sana",
         "text": "Renovation of a place in Llanes (Asturias, Spain), designed as an agritourism and wellbeing space.",
-        "themes": ["patrimoine", "repos"],
+        "themes": [
+          "patrimoine",
+          "repos"
+        ],
         "confirm": "Progress and timeline."
       },
       {
         "phase": "future",
         "title": "Rest coach",
         "text": "Guidance around rest and recovery.",
-        "themes": ["repos"],
+        "themes": [
+          "repos"
+        ],
         "confirm": "Format of the coaching."
       },
       {
         "phase": "future",
         "title": "Âme et conscience",
         "text": "My first novel, currently being written.",
-        "themes": ["ecriture"]
+        "themes": [
+          "ecriture"
+        ]
       }
     ],
     "projects": [
       {
+        "title": "ren0vate",
+        "text": "Worksite management and grant tracking platform across the three Belgian regions, designed for European reach.",
+        "status": "ongoing",
+        "themes": [
+          "tech",
+          "reno"
+        ],
+        "url": "https://www.ren0vate.be"
+      },
+      {
         "title": "La Borbolla / Braña Sana",
         "text": "Heritage renovation in Llanes (Asturias): an agritourism and wellbeing place.",
         "status": "upcoming",
-        "themes": ["patrimoine", "repos"],
+        "themes": [
+          "patrimoine",
+          "repos"
+        ],
         "confirm": "Exact status (in preparation?)."
       },
       {
         "title": "Âme et conscience",
         "text": "First novel, currently being written.",
         "status": "ongoing",
-        "themes": ["ecriture"]
+        "themes": [
+          "ecriture"
+        ]
       },
       {
         "title": "Rest coaching",
         "text": "Guidance around rest and recovery.",
         "status": "upcoming",
-        "themes": ["repos"],
+        "themes": [
+          "repos"
+        ],
         "confirm": "Content of the offer."
       },
       {
         "title": "Websites and tools",
         "text": "Building sites and tools for renovation, grants and beyond.",
         "status": "ongoing",
-        "themes": ["tech", "reno"]
+        "themes": [
+          "tech",
+          "reno"
+        ]
       },
       {
         "title": "Primes-Services",
-        "text": "Handling renovation grant files in the three Belgian regions.",
+        "text": "Over 5,000 renovation grant and subsidy files supported across the three Belgian regions.",
         "status": "done",
-        "themes": ["reno"]
+        "themes": [
+          "reno"
+        ],
+        "confirm": "Still active on LinkedIn: completed or ongoing?"
       }
     ]
   }
