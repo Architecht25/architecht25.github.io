@@ -248,10 +248,12 @@
             "url": "https://www.primes-services.be/"
           },
           {
-            "label": "Cairn"
+            "label": "Cairn",
+            "url": "https://cairn-be5eef90bb8c.herokuapp.com/"
           },
           {
-            "label": "Numerostrat"
+            "label": "Numerostrat",
+            "url": "https://numerostrat-9561e9f52956.herokuapp.com/"
           }
         ]
       },
@@ -501,10 +503,12 @@
             "url": "https://www.primes-services.be/"
           },
           {
-            "label": "Cairn"
+            "label": "Cairn",
+            "url": "https://cairn-be5eef90bb8c.herokuapp.com/"
           },
           {
-            "label": "Numerostrat"
+            "label": "Numerostrat",
+            "url": "https://numerostrat-9561e9f52956.herokuapp.com/"
           }
         ]
       },
