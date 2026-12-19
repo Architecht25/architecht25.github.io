@@ -226,7 +226,9 @@
         "themes": [
           "repos"
         ],
-        "confirm": "Contenu de l'offre."
+        "confirm": "Contenu de l'offre.",
+        "url": "https://architecht25.github.io/brana-sana-profil-test/",
+        "urlLabel": "Ouvrir l'app Braña Sana"
       },
       {
         "title": "Sites et outils web",
@@ -461,7 +463,9 @@
         "themes": [
           "repos"
         ],
-        "confirm": "Content of the offer."
+        "confirm": "Content of the offer.",
+        "url": "https://architecht25.github.io/brana-sana-profil-test/",
+        "urlLabel": "Open the Braña Sana app"
       },
       {
         "title": "Websites and tools",

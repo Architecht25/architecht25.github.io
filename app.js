@@ -183,7 +183,7 @@
       li.appendChild(el('h3', null, pr.title));
       li.appendChild(el('p', null, pr.text));
       if (pr.url) {
-        var a = el('a', null, ui.visit + ' ↗');
+        var a = el('a', null, (pr.urlLabel || ui.visit) + ' ↗');
         a.href = pr.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         li.appendChild(a);
       }
