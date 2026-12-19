@@ -187,6 +187,19 @@
         a.href = pr.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
         li.appendChild(a);
       }
+      if (pr.links) {
+        var ls = el('ul', 'tags links-inline');
+        pr.links.forEach(function (l) {
+          var x = el('li');
+          if (l.url) {
+            var a2 = el('a', null, l.label + ' ↗');
+            a2.href = l.url; a2.target = '_blank'; a2.rel = 'noopener noreferrer';
+            x.appendChild(a2);
+          } else { x.textContent = l.label; }
+          ls.appendChild(x);
+        });
+        li.appendChild(ls);
+      }
       if (pr.confirm) li.appendChild(confirmBadge(ui, pr.confirm));
       cards.appendChild(li);
     });

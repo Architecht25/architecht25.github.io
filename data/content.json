@@ -237,6 +237,22 @@
         "themes": [
           "tech",
           "reno"
+        ],
+        "links": [
+          {
+            "label": "architecht.be",
+            "url": "https://architecht.be/"
+          },
+          {
+            "label": "primes-services.be",
+            "url": "https://www.primes-services.be/"
+          },
+          {
+            "label": "Cairn"
+          },
+          {
+            "label": "Numerostrat"
+          }
         ]
       },
       {
@@ -474,6 +490,22 @@
         "themes": [
           "tech",
           "reno"
+        ],
+        "links": [
+          {
+            "label": "architecht.be",
+            "url": "https://architecht.be/"
+          },
+          {
+            "label": "primes-services.be",
+            "url": "https://www.primes-services.be/"
+          },
+          {
+            "label": "Cairn"
+          },
+          {
+            "label": "Numerostrat"
+          }
         ]
       },
       {

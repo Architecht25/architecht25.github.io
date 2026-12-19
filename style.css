@@ -145,3 +145,6 @@ html { scroll-padding-top: 4.5rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+.links-inline li { font-size: .85rem; }
+.links-inline a { color: var(--sage); }
