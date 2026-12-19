@@ -1,0 +1,267 @@
+{
+  "site": {
+    "name": "Robin du Parc",
+    "email": { "user": "duparcrobin", "domain": "gmail.com" },
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/robinduparc/" },
+      { "label": "Facebook", "url": "https://www.facebook.com/robin.d.parc" }
+    ],
+    "themes": ["reno", "patrimoine", "tech", "ecriture", "repos"]
+  },
+  "fr": {
+    "meta": {
+      "title": "Robin du Parc — Administrateur, auteur, coach repos, rénovation patrimoine, web developer",
+      "description": "Robin du Parc, basé à La Hulpe (Belgique) : rénovation et subsides, patrimoine, repos, écriture et création web."
+    },
+    "ui": {
+      "skip": "Aller au contenu",
+      "themeToggle": "Changer de thème clair/sombre",
+      "langToggle": "EN, switch to English",
+      "langLabel": "EN",
+      "filterLabel": "Filtrer par thème",
+      "filterAll": "Tout",
+      "past": "Passé",
+      "present": "Présent",
+      "future": "À venir",
+      "status": { "ongoing": "En cours", "upcoming": "À venir", "done": "Terminé" },
+      "toConfirm": "À confirmer",
+      "contactBtn": "M'écrire un e-mail",
+      "footer": "Fait à la main, sans traceur ni cookie."
+    },
+    "hero": {
+      "kicker": "La Hulpe, Belgique",
+      "title": "Robin du Parc",
+      "tagline": "Administrateur, auteur, coach repos, rénovation patrimoine, web developer.",
+      "intro": "Bio-ingénieur de formation, j'ai passé une quinzaine d'années à accompagner des projets de rénovation et leurs subsides. Aujourd'hui, je me tourne vers le patrimoine, le repos, l'écriture et la création web.",
+      "photoAlt": "Portrait de Robin du Parc"
+    },
+    "sections": {
+      "journey": { "title": "Parcours", "lead": "Du passé vers ce qui vient. Choisis un thème pour mettre en évidence les étapes liées." },
+      "projects": { "title": "Ce que je construis", "lead": "Projets en cours, à venir ou terminés." },
+      "contact": { "title": "Contact", "lead": "Un projet, une question, une idée ? Écris-moi." }
+    },
+    "themeNames": {
+      "reno": "Rénovation et subsides",
+      "patrimoine": "Patrimoine",
+      "tech": "Tech",
+      "ecriture": "Écriture",
+      "repos": "Repos"
+    },
+    "timeline": [
+      {
+        "phase": "past",
+        "title": "Bio-ingénieur",
+        "text": "Gembloux Agro-Bio Tech, orientation eaux et forêts, puis une année Erasmus à l'ETSI Montes (Universidad Politécnica de Madrid).",
+        "themes": ["patrimoine"]
+      },
+      {
+        "phase": "past",
+        "title": "Primes-Services",
+        "text": "Fondateur et administrateur. Environ 15 ans à gérer des dossiers de subsides à la rénovation dans les trois régions belges : Bruxelles, Flandre et Wallonie.",
+        "themes": ["reno"]
+      },
+      {
+        "phase": "past",
+        "title": "ArchiTECHt",
+        "text": "Société tech : applications et outils pour la rénovation et les primes.",
+        "themes": ["tech", "reno"],
+        "confirm": "Période et statut actuel de la société."
+      },
+      {
+        "phase": "past",
+        "title": "manage-green",
+        "text": "Société de management.",
+        "themes": ["reno"],
+        "confirm": "Description de l'activité et période."
+      },
+      {
+        "phase": "present",
+        "title": "Web developer",
+        "text": "Création de sites et d'outils sur mesure.",
+        "themes": ["tech"]
+      },
+      {
+        "phase": "future",
+        "title": "La Borbolla / Braña Sana",
+        "text": "Rénovation d'un lieu à Llanes (Asturies, Espagne), pensé comme espace d'agrotourisme et de bien-être.",
+        "themes": ["patrimoine", "repos"],
+        "confirm": "Avancement et calendrier."
+      },
+      {
+        "phase": "future",
+        "title": "Coach repos",
+        "text": "Accompagnement autour du repos et de la récupération.",
+        "themes": ["repos"],
+        "confirm": "Format de l'accompagnement."
+      },
+      {
+        "phase": "future",
+        "title": "Âme et conscience",
+        "text": "Mon premier roman, en cours d'écriture.",
+        "themes": ["ecriture"]
+      }
+    ],
+    "projects": [
+      {
+        "title": "La Borbolla / Braña Sana",
+        "text": "Rénovation du patrimoine à Llanes (Asturies) : un lieu d'agrotourisme et de bien-être.",
+        "status": "upcoming",
+        "themes": ["patrimoine", "repos"],
+        "confirm": "Statut exact (en préparation ?)."
+      },
+      {
+        "title": "Âme et conscience",
+        "text": "Premier roman, en cours d'écriture.",
+        "status": "ongoing",
+        "themes": ["ecriture"]
+      },
+      {
+        "title": "Coaching repos",
+        "text": "Accompagnement autour du repos et de la récupération.",
+        "status": "upcoming",
+        "themes": ["repos"],
+        "confirm": "Contenu de l'offre."
+      },
+      {
+        "title": "Sites et outils web",
+        "text": "Création de sites et d'outils pour la rénovation, les primes et au-delà.",
+        "status": "ongoing",
+        "themes": ["tech", "reno"]
+      },
+      {
+        "title": "Primes-Services",
+        "text": "Gestion de dossiers de subsides à la rénovation dans les trois régions belges.",
+        "status": "done",
+        "themes": ["reno"]
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Robin du Parc — Administrator, author, rest coach, heritage renovation, web developer",
+      "description": "Robin du Parc, based in La Hulpe (Belgium): renovation and grants, heritage, rest, writing and web creation."
+    },
+    "ui": {
+      "skip": "Skip to content",
+      "themeToggle": "Switch light/dark theme",
+      "langToggle": "FR, passer en français",
+      "langLabel": "FR",
+      "filterLabel": "Filter by theme",
+      "filterAll": "All",
+      "past": "Past",
+      "present": "Present",
+      "future": "Upcoming",
+      "status": { "ongoing": "In progress", "upcoming": "Upcoming", "done": "Completed" },
+      "toConfirm": "To be confirmed",
+      "contactBtn": "Send me an email",
+      "footer": "Handmade, with no trackers or cookies."
+    },
+    "hero": {
+      "kicker": "La Hulpe, Belgium",
+      "title": "Robin du Parc",
+      "tagline": "Administrator, author, rest coach, heritage renovation, web developer.",
+      "intro": "A bio-engineer by training, I spent about fifteen years supporting renovation projects and their grants. Today I am turning towards heritage, rest, writing and web creation.",
+      "photoAlt": "Portrait of Robin du Parc"
+    },
+    "sections": {
+      "journey": { "title": "Journey", "lead": "From the past towards what comes next. Pick a theme to highlight related steps." },
+      "projects": { "title": "What I'm building", "lead": "Projects in progress, upcoming or completed." },
+      "contact": { "title": "Contact", "lead": "A project, a question, an idea? Write to me." }
+    },
+    "themeNames": {
+      "reno": "Renovation and grants",
+      "patrimoine": "Heritage",
+      "tech": "Tech",
+      "ecriture": "Writing",
+      "repos": "Rest"
+    },
+    "timeline": [
+      {
+        "phase": "past",
+        "title": "Bio-engineer",
+        "text": "Gembloux Agro-Bio Tech, water and forests track, then an Erasmus year at ETSI Montes (Universidad Politécnica de Madrid).",
+        "themes": ["patrimoine"]
+      },
+      {
+        "phase": "past",
+        "title": "Primes-Services",
+        "text": "Founder and administrator. About 15 years handling renovation grant files in the three Belgian regions: Brussels, Flanders and Wallonia.",
+        "themes": ["reno"]
+      },
+      {
+        "phase": "past",
+        "title": "ArchiTECHt",
+        "text": "Tech company: applications and tools for renovation and grants.",
+        "themes": ["tech", "reno"],
+        "confirm": "Period and current status of the company."
+      },
+      {
+        "phase": "past",
+        "title": "manage-green",
+        "text": "Management company.",
+        "themes": ["reno"],
+        "confirm": "Description of the activity and period."
+      },
+      {
+        "phase": "present",
+        "title": "Web developer",
+        "text": "Building custom websites and tools.",
+        "themes": ["tech"]
+      },
+      {
+        "phase": "future",
+        "title": "La Borbolla / Braña Sana",
+        "text": "Renovation of a place in Llanes (Asturias, Spain), designed as an agritourism and wellbeing space.",
+        "themes": ["patrimoine", "repos"],
+        "confirm": "Progress and timeline."
+      },
+      {
+        "phase": "future",
+        "title": "Rest coach",
+        "text": "Guidance around rest and recovery.",
+        "themes": ["repos"],
+        "confirm": "Format of the coaching."
+      },
+      {
+        "phase": "future",
+        "title": "Âme et conscience",
+        "text": "My first novel, currently being written.",
+        "themes": ["ecriture"]
+      }
+    ],
+    "projects": [
+      {
+        "title": "La Borbolla / Braña Sana",
+        "text": "Heritage renovation in Llanes (Asturias): an agritourism and wellbeing place.",
+        "status": "upcoming",
+        "themes": ["patrimoine", "repos"],
+        "confirm": "Exact status (in preparation?)."
+      },
+      {
+        "title": "Âme et conscience",
+        "text": "First novel, currently being written.",
+        "status": "ongoing",
+        "themes": ["ecriture"]
+      },
+      {
+        "title": "Rest coaching",
+        "text": "Guidance around rest and recovery.",
+        "status": "upcoming",
+        "themes": ["repos"],
+        "confirm": "Content of the offer."
+      },
+      {
+        "title": "Websites and tools",
+        "text": "Building sites and tools for renovation, grants and beyond.",
+        "status": "ongoing",
+        "themes": ["tech", "reno"]
+      },
+      {
+        "title": "Primes-Services",
+        "text": "Handling renovation grant files in the three Belgian regions.",
+        "status": "done",
+        "themes": ["reno"]
+      }
+    ]
+  }
+}
