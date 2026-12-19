@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robin du Parc — Administrateur, auteur, coach repos, rénovation patrimoine, web developer</title>
+  <meta name="description" content="Robin du Parc, basé à La Hulpe (Belgique) : rénovation et subsides, patrimoine, repos, écriture et création web.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Robin du Parc">
+  <meta property="og:description" content="Administrateur, auteur, coach repos, rénovation patrimoine, web developer.">
+  <meta property="og:locale" content="fr_BE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://architecht25.github.io/">
+  <meta property="og:image" content="https://architecht25.github.io/assets/og.svg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://architecht25.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Thème appliqué avant le rendu pour éviter un flash */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" id="skip">Aller au contenu</a>
+
+  <header class="top">
+    <a class="brand" href="#" aria-label="Robin du Parc">RdP</a>
+    <nav class="tools" aria-label="Préférences">
+      <button type="button" id="lang-btn" class="btn-ghost" lang="en" aria-label="EN, switch to English">EN</button>
+      <button type="button" id="theme-btn" class="btn-ghost" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="kicker" id="hero-kicker">La Hulpe, Belgique</p>
+        <h1 id="hero-title">Robin du Parc</h1>
+        <p class="tagline" id="hero-tagline">Administrateur, auteur, coach repos, rénovation patrimoine, web developer.</p>
+        <p class="intro" id="hero-intro">Bio-ingénieur de formation, j'ai passé une quinzaine d'années à accompagner des projets de rénovation et leurs subsides. Aujourd'hui, je me tourne vers le patrimoine, le repos, l'écriture et la création web.</p>
+        <p><a class="btn" href="#contact" id="hero-cta">M'écrire un e-mail</a></p>
+      </div>
+      <div class="portrait" id="portrait" role="img" aria-label="Portrait de Robin du Parc">RdP</div>
+    </section>
+
+    <section id="journey" class="block" aria-labelledby="journey-title">
+      <h2 id="journey-title">Parcours</h2>
+      <p class="lead" id="journey-lead">Du passé vers ce qui vient. Choisis un thème pour mettre en évidence les étapes liées.</p>
+      <div class="filters" id="filters" role="group"></div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section id="projects" class="block" aria-labelledby="projects-title">
+      <h2 id="projects-title">Ce que je construis</h2>
+      <p class="lead" id="projects-lead">Projets en cours, à venir ou terminés.</p>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section id="contact" class="block contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="lead" id="contact-lead">Un projet, une question, une idée ? Écris-moi.</p>
+      <p><button type="button" class="btn" id="mail-btn">M'écrire un e-mail</button></p>
+      <ul class="links" id="links"></ul>
+    </section>
+    <noscript><p class="lead">Ce site nécessite JavaScript pour afficher son contenu. / This site needs JavaScript to display its content.</p></noscript>
+  </main>
+
+  <footer class="foot"><small id="footer"></small></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
